@@ -1,19 +1,19 @@
 from mamayman import reverse_code, is_symmetric
 
-# muc 1: test dao chuoi
+# muc 1:dao chuoi
 assert reverse_code("MOMO24") == "42OMOM"
 assert reverse_code("ABC") == "CBA"
 assert reverse_code("") == ""
 print("pass muc 1")
 
-# muc 2: test doi xung chan le
+# muc 2:doi xung chan le
 assert is_symmetric("121") == True
 assert is_symmetric("7887") == True
 assert is_symmetric("MOMO") == False
 assert is_symmetric("123421") == False
 print("pass muc 2")
 
-# muc 3: test chuoi rong va 1 ky tu
+# muc 3:chuoi rong va 1 ky tu
 assert is_symmetric("") == True
 assert is_symmetric("A") == True
 print("pass muc 3")
